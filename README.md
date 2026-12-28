@@ -276,3 +276,10 @@ that platform's rules.
 `!clip` saves a demo clip note for the current stream (in memory and in `clips.txt` next to `chatbot.py`), and `!clips` lists the clips saved this session. No real clip is made and no platform API is called — a real connected bot would call the platform's clip API instead.
 
 **API-ready — works offline as a demo now, connect your own API key to go live.** See `API.md` for the correct API, endpoint, and what you need to supply. No keys are included.
+
+
+## New specifications v1000.0 (28 Dec 2026)
+- Local/offline-first and privacy where relevant; honest demo/starter limits — no fake live, real-money, carrier, military or audited claims.
+- How to use: follow this README's setup steps on your own machine; keep credentials in your own config, never commit secrets.
+- Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
+- © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
