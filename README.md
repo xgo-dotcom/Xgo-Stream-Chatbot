@@ -1,6 +1,6 @@
 # Xgo Stream Chatbot — YouTube / Twitch / Kick
 
-**Price: US$49 one-off — By Joel Garland — Xgo AI**
+**Price: US$49 subscription — By Joel Garland — Xgo AI**
 
 A simple stream-chat bot starter for YouTube, Twitch and Kick.
 Demo only — no real streaming account is needed to try it.
@@ -200,7 +200,7 @@ This product is Gemini-ready — see `API.md` for the correct Google Gemini API.
 No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro. Updated Dec 2026.
 
 - **What you need:** your own Gemini API key from Google AI Studio, set as `GEMINI_API_KEY` (or in `config.json` under `gemini`: model `gemini-3.8-flash`, endpoint `https://generativelanguage.googleapis.com/v1beta`). No key is included.
-- **Honest limits:** this product does not beat Gemini on raw capability, model size or scale — Gemini is Google's large model; this is a small, simple starter template. The demo still runs offline with canned replies until you wire the API in yourself, and Gemini use is billed by Google under your own account. What it honestly offers instead: an offline demo, a one-off price with no subscription, and a kit made to help people.
+- **Honest limits:** this product does not beat Gemini on raw capability, model size or scale — Gemini is Google's large model; this is a small, simple starter template. The demo still runs offline with canned replies until you wire the API in yourself, and Gemini use is billed by Google under your own account. What it honestly offers instead: an offline demo, a subscription price with subscription only, and a kit made to help people.
 
 ## Honest limits
 
@@ -240,7 +240,7 @@ No Gemini 5 exists as of Dec 2026 — latest is Gemini 3.8 Flash / Gemini 3 Pro.
 
 - Gemini API readiness: the correct Google Gemini API is documented (`API.md`), with an empty `gemini` block in `config.example.json` — model `gemini-3.8-flash`, endpoint `https://generativelanguage.googleapis.com/v1beta`. Bring your own key from Google AI Studio; no key is included.
 - Honest limits updated: this product does not claim to beat Gemini on raw capability, model size or scale.
-- Price unchanged: US$49 one-off.
+- Price unchanged: US$49 subscription.
 
 ## Future-proofing (v1.3.2 — Dec 2026)
 
@@ -283,3 +283,29 @@ that platform's rules.
 - How to use: follow this README's setup steps on your own machine; keep credentials in your own config, never commit secrets.
 - Guide picture (`guide.png`) and promo video (`promo.mp4`) live in the GitHub package where published.
 - © Joel Garland / Xgo — All Rights Reserved. Ask first before coding: open an issue, pull request only, at least 1 approval, moelzy merges.
+
+## 👑 Subscribe — A$20/month (Stripe or PayPal, subscription only)
+
+- **Subscribe with Stripe — A$20/month:** live now — [subscribe safely on Stripe](https://buy.stripe.com/7sY14nbvdgUp8IebJM33W00) (pay only on Stripe checkout).
+- **Subscribe with PayPal — A$20/month:** checkout being set up by the owner (not live yet, no payment taken here).
+- Subscription only — no one-off purchase. Software package + app included; cancel any time with Stripe (or PayPal once live).
+- Pay only on Stripe or PayPal checkout — never by bank transfer, gift card or code. No card details are entered in this app.
+- PayPal subscription checkout is still being set up by the owner; the Stripe link above is the live checkout. Owner bank/tax setup stays inside Stripe/PayPal only — never in chat or this repo.
+
+
+## Files (26 top-level entries)
+
+`.editorconfig` · `.gitattributes` · `.github` · `.gitignore` · `API.md` · `BRANCH-PROTECTION.md` · `CHANGELOG.md` · `chatbot.py` · `CODE_OF_CONDUCT.md` · `CODEOWNERS` · `COMMANDS.md` · `config.example.json` · `CONTRIBUTING.md` · `LICENSE` · `PERSONALITY.md` · `PRIVACY.md` · `README.md` · `sample_chat.json` · `SECURITY.md` · `STREAMERS.md` · `SUPPORT.md` · `test.js` · `TWITCH_LIVE.md` · `TWITCH_LIVE_CHECKLIST.md` · `TWITCH_SETUP.md` · `twitch_setup.py`
+
+The app/demo files are the starting point; the support, privacy, security, licence, changelog and GitHub permission files explain the honest demo/starter limits and how to get help. Ask first / pull request only / only moelzy merges; never send passwords, card details or one-time codes. Where a subscription is shown, pay only through the official Stripe checkout link in this README (PayPal only once the owner confirms it is live).
+
+## Support
+
+See `SUPPORT.md` for how to get help, the honest demo/starter limits, and the permission-only contribution rules (ask first, pull request only, only moelzy merges).
+
+See `PRIVACY.md` for what stays on your device, the external checkout/link rules, and the honest demo/starter limits (ask first, pull request only, only moelzy merges).
+
+
+## Package picture
+
+Xgo Stream Chatbot uses the Xgo realistic professional v4 picture (deep navy/gold, adult presentation, no cartoon/kid look), embedded as the hero/guide picture in `the package picture pack`. Image: AI-generated realistic picture — not a photograph. Honest limits: Demo only — no real streaming account is needed to try it.
